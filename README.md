@@ -1,6 +1,6 @@
 # Retail Trading Monitor
 
-**02 December 2026**
+**03 December 2026**
 
 _Daily read-through on promotional intensity and UK consumer search interest._
 
@@ -8,10 +8,7 @@ _Daily read-through on promotional intensity and UK consumer search interest._
 
 ## 🚨 Changes Worth Noticing
 
-- **Boohoo:** median markdown eased by 7.0pp.
-- **PrettyLittleThing:** median markdown eased by 8.0pp.
-- **BoohooMAN:** markdown breadth decreased by 4.0pp.
-- **BoohooMAN:** median markdown eased by 25.0pp.
+- **BoohooMAN:** markdown breadth increased by 4.0pp.
 
 ---
 
@@ -19,39 +16,39 @@ _Daily read-through on promotional intensity and UK consumer search interest._
 
 ### Boohoo
 
-**Assortment:** 1,828 products
+**Assortment:** 1,831 products
 
-**On markdown:** 97.3% · ↓ 1.0pp vs prior day
+**On markdown:** 98.2% · ↑ 0.9pp vs prior day
 
-**Average markdown:** 34.7% · ↓ 7.5pp vs prior day
+**Average markdown:** 33.5% · ↓ 1.2pp vs prior day
 
-**Median markdown:** 33.0% · ↓ 7.0pp vs prior day
+**Median markdown:** 30.0% · ↓ 3.0pp vs prior day
 
-**≥30% off:** 1,601 · **≥50% off:** 264
+**≥30% off:** 1,679 · **≥50% off:** 240
 
 ### PrettyLittleThing
 
-**Assortment:** 8,473 products
+**Assortment:** 8,220 products
 
-**On markdown:** 98.0% · ↑ 1.6pp vs prior day
+**On markdown:** 96.1% · ↓ 1.9pp vs prior day
 
-**Average markdown:** 44.2% · ↓ 4.2pp vs prior day
+**Average markdown:** 45.3% · ↑ 1.1pp vs prior day
 
-**Median markdown:** 40.0% · ↓ 8.0pp vs prior day
+**Median markdown:** 40.0% · → unchanged vs prior day
 
-**≥30% off:** 7,798 · **≥50% off:** 3,910
+**≥30% off:** 7,308 · **≥50% off:** 3,706
 
 ### BoohooMAN
 
-**Assortment:** 1,555 products
+**Assortment:** 194 products
 
-**On markdown:** 96.0% · ↓ 4.0pp vs prior day
+**On markdown:** 100.0% · ↑ 4.0pp vs prior day
 
-**Average markdown:** 25.1% · ↓ 26.2pp vs prior day
+**Average markdown:** 25.0% · ↓ 0.1pp vs prior day
 
-**Median markdown:** 25.0% · ↓ 25.0pp vs prior day
+**Median markdown:** 25.0% · → unchanged vs prior day
 
-**≥30% off:** 22 · **≥50% off:** 12
+**≥30% off:** 0 · **≥50% off:** 0
 
 ---
 
