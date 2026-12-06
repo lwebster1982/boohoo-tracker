@@ -1,15 +1,8 @@
 # Retail Trading Monitor
 
-**05 December 2026**
+**06 December 2026**
 
 _Daily read-through on promotional intensity and UK consumer search interest._
-
----
-
-## 🚨 Changes Worth Noticing
-
-- **Boohoo:** median markdown eased by 5.0pp.
-- **BoohooMAN:** markdown breadth increased by 8.8pp.
 
 ---
 
@@ -17,39 +10,39 @@ _Daily read-through on promotional intensity and UK consumer search interest._
 
 ### Boohoo
 
-**Assortment:** 1,903 products
+**Assortment:** 1,873 products
 
-**On markdown:** 97.5% · ↑ 0.1pp vs prior day
+**On markdown:** 98.1% · ↑ 0.6pp vs prior day
 
-**Average markdown:** 34.8% · ↓ 4.3pp vs prior day
+**Average markdown:** 35.2% · ↑ 0.4pp vs prior day
 
-**Median markdown:** 25.0% · ↓ 5.0pp vs prior day
+**Median markdown:** 25.0% · → unchanged vs prior day
 
-**≥30% off:** 686 · **≥50% off:** 415
+**≥30% off:** 684 · **≥50% off:** 407
 
 ### PrettyLittleThing
 
-**Assortment:** 8,657 products
+**Assortment:** 8,816 products
 
-**On markdown:** 96.7% · ↓ 0.1pp vs prior day
+**On markdown:** 96.2% · ↓ 0.5pp vs prior day
 
-**Average markdown:** 44.7% · ↓ 2.0pp vs prior day
-
-**Median markdown:** 48.0% · ↓ 2.0pp vs prior day
-
-**≥30% off:** 5,481 · **≥50% off:** 4,108
-
-### BoohooMAN
-
-**Assortment:** 1,586 products
-
-**On markdown:** 99.9% · ↑ 8.8pp vs prior day
-
-**Average markdown:** 37.7% · → unchanged vs prior day
+**Average markdown:** 44.5% · ↓ 0.2pp vs prior day
 
 **Median markdown:** 48.0% · → unchanged vs prior day
 
-**≥30% off:** 882 · **≥50% off:** 8
+**≥30% off:** 5,503 · **≥50% off:** 4,084
+
+### BoohooMAN
+
+**Assortment:** 1,536 products
+
+**On markdown:** 100.0% · ↑ 0.1pp vs prior day
+
+**Average markdown:** 37.9% · ↑ 0.2pp vs prior day
+
+**Median markdown:** 48.0% · → unchanged vs prior day
+
+**≥30% off:** 864 · **≥50% off:** 1
 
 ---
 
