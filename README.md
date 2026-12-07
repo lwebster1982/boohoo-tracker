@@ -1,8 +1,17 @@
 # Retail Trading Monitor
 
-**06 December 2026**
+**07 December 2026**
 
 _Daily read-through on promotional intensity and UK consumer search interest._
+
+---
+
+## 🚨 Changes Worth Noticing
+
+- **Boohoo:** median markdown eased by 5.0pp.
+- **PrettyLittleThing:** median markdown eased by 8.0pp.
+- **BoohooMAN:** median markdown eased by 8.0pp.
+- **BoohooMAN:** 7-day search interest increased by 12.2%.
 
 ---
 
@@ -10,39 +19,39 @@ _Daily read-through on promotional intensity and UK consumer search interest._
 
 ### Boohoo
 
-**Assortment:** 1,873 products
+**Assortment:** 1,881 products
 
-**On markdown:** 98.1% · ↑ 0.6pp vs prior day
+**On markdown:** 96.2% · ↓ 1.9pp vs prior day
 
-**Average markdown:** 35.2% · ↑ 0.4pp vs prior day
+**Average markdown:** 32.1% · ↓ 3.1pp vs prior day
 
-**Median markdown:** 25.0% · → unchanged vs prior day
+**Median markdown:** 20.0% · ↓ 5.0pp vs prior day
 
-**≥30% off:** 684 · **≥50% off:** 407
+**≥30% off:** 629 · **≥50% off:** 381
 
 ### PrettyLittleThing
 
-**Assortment:** 8,816 products
+**Assortment:** 8,658 products
 
-**On markdown:** 96.2% · ↓ 0.5pp vs prior day
+**On markdown:** 95.8% · ↓ 0.4pp vs prior day
 
-**Average markdown:** 44.5% · ↓ 0.2pp vs prior day
+**Average markdown:** 42.5% · ↓ 2.0pp vs prior day
 
-**Median markdown:** 48.0% · → unchanged vs prior day
+**Median markdown:** 40.0% · ↓ 8.0pp vs prior day
 
-**≥30% off:** 5,503 · **≥50% off:** 4,084
+**≥30% off:** 5,322 · **≥50% off:** 3,806
 
 ### BoohooMAN
 
-**Assortment:** 1,536 products
+**Assortment:** 1,588 products
 
-**On markdown:** 100.0% · ↑ 0.1pp vs prior day
+**On markdown:** 100.0% · → unchanged vs prior day
 
-**Average markdown:** 37.9% · ↑ 0.2pp vs prior day
+**Average markdown:** 33.5% · ↓ 4.4pp vs prior day
 
-**Median markdown:** 48.0% · → unchanged vs prior day
+**Median markdown:** 40.0% · ↓ 8.0pp vs prior day
 
-**≥30% off:** 864 · **≥50% off:** 1
+**≥30% off:** 907 · **≥50% off:** 2
 
 ---
 
@@ -52,16 +61,16 @@ _Trailing 30-day Google search interest, normalised to ASOS = 100._
 
 | Brand | Search index |
 |---|---:|
-| **Next** | 882.1 |
-| **Zara** | 236.5 |
+| **Next** | 868.0 |
+| **Zara** | 232.0 |
 | **ASOS** | 100.0 |
-| **H&M** | 92.9 |
-| **Mango** | 80.3 |
-| **New Look** | 73.8 |
-| **River Island** | 57.8 |
-| **Boohoo** | 39.0 |
-| **BoohooMAN** | 9.1 |
-| **M&S** | 7.2 |
+| **H&M** | 91.9 |
+| **Mango** | 79.6 |
+| **New Look** | 74.1 |
+| **River Island** | 57.6 |
+| **Boohoo** | 38.5 |
+| **BoohooMAN** | 9.2 |
+| **M&S** | 7.6 |
 | **Karen Millen** | 7.0 |
 | **PrettyLittleThing** | 0.0 |
 
@@ -73,11 +82,11 @@ _Momentum is shown only for Boohoo, PLT, BoohooMAN and Karen Millen._
 
 ### Boohoo
 
-**Current search index:** 39.0
+**Current search index:** 38.5
 
-**7-day momentum:** ↓ 2.7%
+**7-day momentum:** ↓ 3.3%
 
-**30-day momentum:** ↑ 33.6%
+**30-day momentum:** ↑ 32.3%
 
 ### PrettyLittleThing
 
@@ -89,19 +98,19 @@ _Momentum is shown only for Boohoo, PLT, BoohooMAN and Karen Millen._
 
 ### BoohooMAN
 
-**Current search index:** 9.1
+**Current search index:** 9.2
 
-**7-day momentum:** ↑ 5.8%
+**7-day momentum:** ↑ 12.2%
 
-**30-day momentum:** ↑ 56.9%
+**30-day momentum:** ↑ 61.4%
 
 ### Karen Millen
 
 **Current search index:** 7.0
 
-**7-day momentum:** ↓ 2.8%
+**7-day momentum:** ↓ 6.7%
 
-**30-day momentum:** ↑ 29.6%
+**30-day momentum:** ↑ 27.3%
 
 ---
 
